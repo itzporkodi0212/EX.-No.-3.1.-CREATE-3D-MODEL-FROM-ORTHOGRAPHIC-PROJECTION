@@ -11,31 +11,40 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+Steps
+New Design, set units to mm, save as Clevis.
+Front-view profile sketch
+Create a sketch on the Front plane, the plane where the Ø16 circle faces you.
+<img width="650" height="852" alt="create sketch" src="https://github.com/user-attachments/assets/6b33cf16-a917-4b0e-81b8-7b25996d1463" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+Draw an R16 arc centred on the origin, then two tangent horizontal lines (top and bottom) running 36 to the right of the centre.
+Close the profile with a vertical line at the right end, so the total length is 52.
+Draw a Ø16 circle at the origin.
+Extrude the body
+Press E, select the outer profile only, and set the distance to 40 mm, Symmetric.
+Then select the Ø16 circle and use Extrude → Cut → All to make the cross hole.
+<img width="697" height="587" alt="extrude" src="https://github.com/user-attachments/assets/f4576344-0134-4a19-8b20-cd62cfd4ca63" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Slot
+Create a sketch on the top face of the body.
+Draw a rectangle 18 wide, centred, starting at the rounded end and ending 41 from it. That leaves 11 to the right end.
+Use Extrude → Cut → All through the 32 mm height.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+Rod
+Create a sketch on the right end face.
+Draw a Ø18 circle at the centre of the face.
+Use Extrude → Join with 32 mm outward.
+Finish
+<img width="740" height="212" alt="Screenshot 2026-12-01 091739" src="https://github.com/user-attachments/assets/3e3763e1-68cf-4f2a-8ea9-6c0acadd36cd" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+Set the view cube to Home and apply an appearance with A if you want one.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+Drawing sheet (if required)
+Go to File → New Drawing → From Design.
+Add the front, top, right-side and isometric views, then the dimensions.
+<img width="1143" height="672" alt="Screenshot 2026-12-06 131723" src="https://github.com/user-attachments/assets/ae3da4c3-4832-4dc1-91e2-1e5041462874" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
