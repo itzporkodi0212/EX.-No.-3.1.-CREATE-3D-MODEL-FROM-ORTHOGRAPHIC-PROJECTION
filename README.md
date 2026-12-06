@@ -50,7 +50,8 @@ Add the front, top, right-side and isometric views, then the dimensions.
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
-<img width="1086" height="766" alt="image" src="https://github.com/user-attachments/assets/aa481755-2099-4883-bd1d-c592d9db4757" />
+<img width="971" height="690" alt="Screenshot 2026-12-06 131205" src="https://github.com/user-attachments/assets/f6b22652-2574-4669-8cc7-e51e9ef0382e" />
+
 
 
 ## RESULT:
